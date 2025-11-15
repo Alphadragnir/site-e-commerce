@@ -1,0 +1,59 @@
+.produit {
+    width: 1000px;
+    height: 200px;
+    background-color: white;
+    border-radius: 5px;
+    border: 1px solid grey;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+    margin-top: 10px;
+
+}
+
+.gauche {
+    margin: 5px;
+    background-color: lightcyan;
+    width: 35%;
+    text-align : center;
+}
+
+.milieu {
+    margin: 5px;
+    background-color: lightcyan;
+    width: 50%;
+    display : flex;
+    flex-direction: column; ;
+}
+
+.droit {
+    margin: 5px;
+    background-color: lightcyan;
+    width: 20%;
+    display : flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.beau
+{
+    margin : auto;
+    width : 420px;
+    border-radius: 5px;
+    background-color: lightgreen;
+    padding: 5px;
+    margin : 4px;
+    border : 2px solid gray;
+}
+
+.leprix
+{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 28px;
+    font-style: italic;
+    color: blue;
+    font-weight: 900;
+}
